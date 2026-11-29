@@ -56,7 +56,7 @@ def bilateral_rer(fx_monthly: pd.Series, cpi_cr: pd.Series, cpi_us: pd.Series) -
     Higher = stronger colón in real terms (Costa Rica dearer for dollar earners).
     Defined only where all three inputs exist.
     """
-    df = pd.concat({"e": fx_monthly, "cr": cpi_cr, "us": cpi_us}, axis=1).dropna()
+    df = pd.concat({"e": fx_monthly, "cr": cpi_cr, "us": cpi_us}, axis=1, sort=True).dropna()
     return (df["cr"] / df["us"]) / df["e"]
 
 

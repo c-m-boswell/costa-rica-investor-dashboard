@@ -29,6 +29,9 @@ BLS_V2 = "https://api.bls.gov/publicAPI/v2/timeseries/data/"
 WB_API = "https://api.worldbank.org/v2/country/{codes}/indicator/{indicator}"
 ICT_STATS_PAGE = "https://www.ict.go.cr/es/estadisticas/informes-estadisticos.html"
 
+REPO_URL = "https://github.com/c-m-boswell/costa-rica-investor-dashboard"
+VERIFICATION_REPORT_URL = f"{REPO_URL}/blob/main/verification/report.md"
+
 DAILY, MONTHLY, QUARTERLY, ANNUAL = "daily", "monthly", "quarterly", "annual"
 
 

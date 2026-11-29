@@ -22,7 +22,7 @@ def _need(S: dict[str, pd.Series], *ids: str) -> None:
 
 
 def _max_abs_diff(a: pd.Series, b: pd.Series, start: str) -> float:
-    d = pd.concat([a, b], axis=1).dropna()
+    d = pd.concat([a, b], axis=1, sort=True).dropna()
     d = d[d.index >= start]
     return float((d.iloc[:, 0] - d.iloc[:, 1]).abs().max()) if len(d) else float("nan")
 

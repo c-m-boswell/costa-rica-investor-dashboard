@@ -60,7 +60,9 @@ def load_job(job_id: str, *, live: bool = True, runner: JobRunner = run_job,
         return _fallback(series_ids, "live fetch disabled", data_dir)
     try:
         frames, extra = runner(job_id)
-        fetched_at = now_utc()
+        extra = dict(extra)
+        # A caching runner (the app) passes the time of the real fetch; default to now.
+        fetched_at = extra.pop("fetched_at", None) or now_utc()
         return {
             sid: SeriesResult(sid, frames[sid], build_meta(C.SERIES[sid], frames[sid], fetched_at, **extra), OK,
                               extra=extra)
