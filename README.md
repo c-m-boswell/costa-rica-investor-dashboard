@@ -16,7 +16,7 @@ A Streamlit dashboard of 8 economic indicators for Costa Rica, built only from o
 It refreshes on demand, falls back to committed snapshots if a source is down, and comes with a
 verification package showing the data match official publications.
 
-**Live app:** _link added after deployment_ · **Verification:** [VERIFICATION.md](VERIFICATION.md),
+**Live app:** [https://costa-rica-investor-dashboard-nlowjeul5ucfzgmjlwnpfk.streamlit.app/](https://costa-rica-investor-dashboard-nlowjeul5ucfzgmjlwnpfk.streamlit.app/) · **Verification:** [VERIFICATION.md](VERIFICATION.md),
 [verification/report.md](verification/report.md) · **Sources:** [docs/data_sources.md](docs/data_sources.md)
 
 ![Dashboard screenshot](docs/img/dashboard-local.png)
