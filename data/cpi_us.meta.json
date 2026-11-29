@@ -1,0 +1,21 @@
+{
+  "series_id": "cpi_us",
+  "name": "US CPI-U, all items, US city average, NSA",
+  "source": "BLS",
+  "source_url": "https://data.bls.gov/timeseries/CUUR0000SA0",
+  "catalog_url": "https://www.bls.gov/cpi/data.htm",
+  "code": "CUUR0000SA0",
+  "units": "index, 1982-84 = 100",
+  "frequency": "monthly",
+  "fetched_at": "2026-11-29T20:03:36+00:00",
+  "first_obs": "2013-01-01",
+  "last_obs": "2026-10-01",
+  "row_count": 165,
+  "notes": "",
+  "known_gaps": [
+    {
+      "date": "2025-10-01",
+      "reason": "Data unavailable due to the 2025 lapse in appropriations"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "series_id": "imae_total_yoy_official",
+  "name": "IMAE total trend-cycle, official YoY",
+  "source": "BCCR",
+  "source_url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1588?Cuadro=944",
+  "catalog_url": "https://apim.bccr.fi.cr/SDDE/api/Bccr.GE.SDDE.Publico.Indicadores.API/indicadoresEconomicos/descargar?idioma=ES",
+  "code": "95262",
+  "units": "%",
+  "frequency": "monthly",
+  "fetched_at": "2026-11-29T20:02:39+00:00",
+  "first_obs": "2013-01-01",
+  "last_obs": "2026-09-01",
+  "row_count": 165,
+  "notes": ""
+}

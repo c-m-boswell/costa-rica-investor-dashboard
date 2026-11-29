@@ -9,8 +9,18 @@ publisher's own catalog and confirmed by fetching data. The evidence is in
 - code checks (first and last observation);
 - spot checks.
 
-Display window: January 2015 to latest. Fetch window: from January 2014. All BCCR series
-below return data from December 2013.
+**Display window:** January 2015 to latest.
+
+**Fetch window:** January 2013 to latest, one year earlier than the brief's January 2014.
+The 12-month rolling totals (arrivals) and the 4-quarter rolling totals (travel receipts)
+need a year of history before their own year-over-year change can start in January 2015.
+The same applies to the 3-month average of the lodging year-over-year rate.
+
+**Known gaps:**
+- **US CPI-U, October 2025.** BLS never published it; its footnote reads "Data unavailable
+  due to the 2025 lapse in appropriations". The gap is recorded in `data/cpi_us.meta.json`
+  (`known_gaps`) and is not filled. The bilateral real exchange rate is therefore missing
+  for October 2025.
 
 ## Access summary
 
@@ -130,17 +140,36 @@ foreign tourists who stay overnight and excludes residents, cruise passengers, c
 transport workers. ICT has no API. The backfill uses these official files from
 https://www.ict.go.cr/es/estadisticas/informes-estadisticos.html:
 
+The backfill is built by `scripts/build_ict_backfill.py` into `data/ict_arrivals_backfill.csv`.
+Each row of that file records the URL of the file it came from. Paths below are relative to
+`https://www.ict.go.cr/es/documentos-institucionales/estadísticas/informes-estadísticos/`
+unless shown in full.
+
 | Data | File (ICT) | Table |
 |---|---|---|
-| Total arrivals by month, 2013–2025 | *Anuario de Turismo 2025*: `/es/documentos-institucionales/estadísticas/informes-estadísticos/anuarios/2005-2015/3297-anuario-de-turismo-2025.html` | Cuadro 6 |
-| US arrivals by month, 2014–2016 (and 2007–2017) | *Anuario 2017*: `.../anuarios/2005-2015/1103-2017-1.html` | Cuadro 19 |
-| US arrivals by month, 2017 | *Anuario 2017* | Cuadro 1 |
-| US arrivals by month, 2018 | *Anuario 2018*: `.../anuarios/2005-2015/1349-2018-1.html` | Cuadro 1 |
-| US arrivals by month, 2019 | *Anuario 2019*: `.../anuarios/2005-2015/1583-2019-1.html` | Cuadro 1 |
-| US arrivals by month, 2020–2024 | *Anuarios 2020–2024*: `.../1900-2020-1.html`, `.../2073-2021-1.html`, `.../2269-2022-4.html`, `.../2571-2023-12.html`, `.../2863-2024-4.html` | Cuadro 1 (to be confirmed per file in Phase 2) |
-| US and total by month, 2025 | December 2025 monthly report: `.../recientes/3276-2025-12-llegadas-internacionales.html` | Cuadro 1 |
-| US and total by month, 2026 to date | Current-year monthly report ("pdf 2026", "recientes" section): `/en/documents/estadísticas/informes-estadísticos/recientes/2893-2025.html` | Cuadro 1 |
-| Annual totals 1951–2025 (cross-check) | XLSX "Series sitio web ICT 2025": `/en/documents/estadísticas/cifras-turísticas/3242-series-sitio-web-ict-2025.html` | TV_1951-2025, Todas_vías |
+| Total and US arrivals by month, 2013–2016 | *Anuario de Turismo 2017*: `anuarios/2005-2015/1103-2017-1.html` | Cuadro 13 (total, by month 2007–2017) and Cuadro 19 (US, by month 2007–2017) |
+| Total and US by month, 2017 | *Anuario 2017* (same file) | Cuadro 1 (all ports, by country and month) |
+| Total and US by month, 2018 | *Anuario 2018*: `anuarios/2005-2015/1349-2018-1.html` | Cuadro 1 |
+| Total and US by month, 2019 | *Anuario 2019*: `anuarios/2005-2015/1583-2019-1.html` | Cuadro 1 |
+| Total and US by month, 2020 | *Anuario 2020*: `anuarios/2005-2015/1900-2020-1.html` | Cuadro 1 |
+| Total and US by month, 2021 | *Anuario 2021*: `anuarios/2005-2015/2073-2021-1.html` | Cuadro 1 |
+| Total and US by month, 2022 | *Anuario 2022*: `anuarios/2005-2015/2269-2022-4.html` | Cuadro 1 |
+| Total and US by month, 2023 | *Anuario 2023*: `anuarios/2005-2015/2571-2023-12.html` | Cuadro 1 |
+| Total and US by month, 2024 | *Anuario 2024*: `anuarios/2005-2015/2863-2024-4.html` | Cuadro 1 |
+| Total and US by month, 2025 | December 2025 monthly report: `recientes/3276-2025-12-llegadas-internacionales.html` | Cuadro 1 |
+| Total and US by month, 2026 to date | Current-year monthly report ("pdf 2026" in the "recientes" section): `https://www.ict.go.cr/en/documents/estadísticas/informes-estadísticos/recientes/2893-2025.html` | Cuadro 1 |
+| Annual totals (cross-check only) | XLSX "Series sitio web ICT 2025": `https://www.ict.go.cr/en/documents/estadísticas/cifras-turísticas/3242-series-sitio-web-ict-2025.html` | Sheets TV_1951-2025 (total) and Todas_vías (by country, 2017–2025) |
+| Total by month, 2013–2025 (reference only) | *Anuario de Turismo 2025*: `anuarios/2005-2015/3297-anuario-de-turismo-2025.html` | Cuadro 6 |
+
+**Checks the builder enforces.** The build stops if any check fails.
+
+- **Space-separated thousands.** PDF text prints thousands with spaces, e.g. "321 992 331 967".
+  Each row is accepted only if exactly one reading has its months adding up to the printed
+  row total (or, in the 2013–2016 tables, to the column totals).
+- **Annual totals.** Months add up to ICT's annual workbook figures for total arrivals
+  2013–2025 and US arrivals 2017–2025.
+- **Overlapping sources.** The 2017 monthly values from the two 2017-yearbook tables are
+  identical (Cuadros 13 and 19 versus Cuadro 1).
 
 **Fetcher design.** The live fetcher scrapes the "Informes estadísticos" page for the
 current-year file in the "recientes" section and parses Cuadro 1. That table holds the TOTAL

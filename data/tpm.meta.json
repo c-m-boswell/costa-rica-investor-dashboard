@@ -1,0 +1,15 @@
+{
+  "series_id": "tpm",
+  "name": "Monetary policy rate (TPM)",
+  "source": "BCCR",
+  "source_url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/358?Cuadro=223",
+  "catalog_url": "https://apim.bccr.fi.cr/SDDE/api/Bccr.GE.SDDE.Publico.Indicadores.API/indicadoresEconomicos/descargar?idioma=ES",
+  "code": "3541",
+  "units": "% per year",
+  "frequency": "daily",
+  "fetched_at": "2026-11-29T20:02:38+00:00",
+  "first_obs": "2013-01-01",
+  "last_obs": "2026-11-29",
+  "row_count": 5081,
+  "notes": ""
+}

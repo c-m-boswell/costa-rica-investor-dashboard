@@ -1,0 +1,15 @@
+{
+  "series_id": "cpi_cr_yoy_official",
+  "name": "CPI, official year-over-year change",
+  "source": "INEC (via BCCR)",
+  "source_url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/969?Cuadro=1016",
+  "catalog_url": "https://apim.bccr.fi.cr/SDDE/api/Bccr.GE.SDDE.Publico.Indicadores.API/indicadoresEconomicos/descargar?idioma=ES",
+  "code": "98407",
+  "units": "%",
+  "frequency": "monthly",
+  "fetched_at": "2026-11-29T20:02:37+00:00",
+  "first_obs": "2013-01-01",
+  "last_obs": "2026-10-01",
+  "row_count": 166,
+  "notes": "Cross-check for the calculated rate."
+}

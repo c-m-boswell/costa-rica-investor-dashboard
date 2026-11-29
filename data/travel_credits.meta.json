@@ -1,0 +1,15 @@
+{
+  "series_id": "travel_credits",
+  "name": "Balance of payments: travel (viajes) credits",
+  "source": "BCCR",
+  "source_url": "https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/768?Cuadro=342",
+  "catalog_url": "https://apim.bccr.fi.cr/SDDE/api/Bccr.GE.SDDE.Publico.Indicadores.API/indicadoresEconomicos/descargar?idioma=ES",
+  "code": "24011",
+  "units": "US$ millions",
+  "frequency": "quarterly",
+  "fetched_at": "2026-11-29T20:02:41+00:00",
+  "first_obs": "2013-03-31",
+  "last_obs": "2026-06-30",
+  "row_count": 54,
+  "notes": "Services exports: travel. BPM6."
+}

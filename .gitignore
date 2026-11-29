@@ -16,3 +16,6 @@ discovery/raw/
 *.log
 .DS_Store
 Thumbs.db
+
+# Downloaded source files (rebuilt on demand)
+.cache/

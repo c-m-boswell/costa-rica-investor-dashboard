@@ -1,0 +1,158 @@
+{
+  "run_started": "2026-11-29T20:03:35+00:00",
+  "run_finished": "2026-11-29T20:03:36+00:00",
+  "series": [
+    {
+      "series_id": "arrivals_total",
+      "status": "ok",
+      "last_obs": "2026-10-01",
+      "rows": 166,
+      "fetched_at": "2026-11-29T20:02:53+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "arrivals_us",
+      "status": "ok",
+      "last_obs": "2026-10-01",
+      "rows": 166,
+      "fetched_at": "2026-11-29T20:02:53+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "cpi_cr",
+      "status": "ok",
+      "last_obs": "2026-10-01",
+      "rows": 166,
+      "fetched_at": "2026-11-29T20:02:37+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "cpi_cr_yoy_official",
+      "status": "ok",
+      "last_obs": "2026-10-01",
+      "rows": 166,
+      "fetched_at": "2026-11-29T20:02:37+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "cpi_us",
+      "status": "ok",
+      "last_obs": "2026-10-01",
+      "rows": 165,
+      "fetched_at": "2026-11-29T20:03:36+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "fx_buy",
+      "status": "ok",
+      "last_obs": "2026-11-29",
+      "rows": 5081,
+      "fetched_at": "2026-11-29T20:02:35+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "fx_sell",
+      "status": "ok",
+      "last_obs": "2026-11-29",
+      "rows": 5081,
+      "fetched_at": "2026-11-29T20:02:34+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "imae_rd",
+      "status": "ok",
+      "last_obs": "2026-09-01",
+      "rows": 165,
+      "fetched_at": "2026-11-29T20:02:40+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "imae_rd_yoy_official",
+      "status": "ok",
+      "last_obs": "2026-09-01",
+      "rows": 165,
+      "fetched_at": "2026-11-29T20:02:40+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "imae_total",
+      "status": "ok",
+      "last_obs": "2026-09-01",
+      "rows": 165,
+      "fetched_at": "2026-11-29T20:02:38+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "imae_total_yoy_official",
+      "status": "ok",
+      "last_obs": "2026-09-01",
+      "rows": 165,
+      "fetched_at": "2026-11-29T20:02:39+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "itcer",
+      "status": "ok",
+      "last_obs": "2026-09-01",
+      "rows": 165,
+      "fetched_at": "2026-11-29T20:02:36+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "lodging",
+      "status": "ok",
+      "last_obs": "2026-09-01",
+      "rows": 165,
+      "fetched_at": "2026-11-29T20:02:41+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "lodging_yoy_official",
+      "status": "ok",
+      "last_obs": "2026-09-01",
+      "rows": 165,
+      "fetched_at": "2026-11-29T20:02:42+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "tpm",
+      "status": "ok",
+      "last_obs": "2026-11-29",
+      "rows": 5081,
+      "fetched_at": "2026-11-29T20:02:38+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "travel_credits",
+      "status": "ok",
+      "last_obs": "2026-06-30",
+      "rows": 54,
+      "fetched_at": "2026-11-29T20:02:41+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "wgi_pv_cri",
+      "status": "ok",
+      "last_obs": "2025-12-31",
+      "rows": 13,
+      "fetched_at": "2026-11-29T20:02:54+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "wgi_pv_mex",
+      "status": "ok",
+      "last_obs": "2025-12-31",
+      "rows": 13,
+      "fetched_at": "2026-11-29T20:02:54+00:00",
+      "message": ""
+    },
+    {
+      "series_id": "wgi_pv_pan",
+      "status": "ok",
+      "last_obs": "2025-12-31",
+      "rows": 13,
+      "fetched_at": "2026-11-29T20:02:54+00:00",
+      "message": ""
+    }
+  ]
+}

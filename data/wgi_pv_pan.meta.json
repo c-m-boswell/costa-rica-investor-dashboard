@@ -1,0 +1,15 @@
+{
+  "series_id": "wgi_pv_pan",
+  "name": "Political Stability and Absence of Violence/Terrorism: Panama",
+  "source": "World Bank (WGI)",
+  "source_url": "https://data.worldbank.org/indicator/GOV_WGI_PV.SC?locations=PA",
+  "catalog_url": "https://api.worldbank.org/v2/indicator/GOV_WGI_PV.SC?format=json",
+  "code": "GOV_WGI_PV.SC",
+  "units": "score, 0-100",
+  "frequency": "annual",
+  "fetched_at": "2026-11-29T20:02:54+00:00",
+  "first_obs": "2013-12-31",
+  "last_obs": "2025-12-31",
+  "row_count": 13,
+  "notes": "Annual, published with a lag; based on perceptions."
+}

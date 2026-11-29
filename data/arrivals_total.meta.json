@@ -1,0 +1,18 @@
+{
+  "series_id": "arrivals_total",
+  "name": "International tourist arrivals, all ports of entry",
+  "source": "ICT",
+  "source_url": "https://www.ict.go.cr/es/estadisticas/informes-estadisticos.html",
+  "catalog_url": "https://www.ict.go.cr/es/estadisticas/informes-estadisticos.html",
+  "code": "Llegadas internacionales, todas las vías: TOTAL",
+  "units": "persons",
+  "frequency": "monthly",
+  "fetched_at": "2026-11-29T20:02:53+00:00",
+  "first_obs": "2013-01-01",
+  "last_obs": "2026-10-01",
+  "row_count": 166,
+  "notes": "Overnight foreign visitors (DGME records); excludes residents, cruise passengers, crews.",
+  "latest_report_url": "https://www.ict.go.cr/en/documents/estadísticas/informes-estadísticos/recientes/2893-2025.html",
+  "latest_report_year": 2026,
+  "latest_report_months": 10
+}
