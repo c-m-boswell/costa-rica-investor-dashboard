@@ -1,10 +1,10 @@
 # Verification report
 
-Generated 2026-11-29T20:24:38+00:00 by `scripts/verify_data.py` from the snapshots in `data/`.
+Generated 2026-11-29T20:29:01+00:00 by `scripts/verify_data.py` from the snapshots in `data/`.
 
 **Overall: PASS** - 142 passed, 0 failed, 0 stale, 1 revised (first-release values later revised by the publisher).
 
-Last data refresh (`data/refresh_log.json`): started 2026-11-29T20:03:35+00:00, 19 series fetched live, 0 kept their previous snapshot, 0 failed.
+Last data refresh (`data/refresh_log.json`): started 2026-11-29T20:28:41+00:00, 19 series fetched live, 0 kept their previous snapshot, 0 failed.
 
 ## Series checks
 
