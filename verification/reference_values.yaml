@@ -1,0 +1,317 @@
+# Spot-check reference values from official publications.
+#
+# Each entry is compared by scripts/verify_data.py with what the dashboard shows:
+#   measure: level   value of the series on `date`
+#            yoy     year-over-year % change the dashboard calculates for `date`
+#            sum     sum of the series from `start` to `end` (inclusive)
+#   kind:    level -> must match after rounding to `decimals` (the published precision)
+#            rate  -> must be within +/-0.05 percentage points
+#   vintage: true -> a first-release value later revised by the publisher; reported, not a failure.
+#
+# Dates follow the dashboard conventions (monthly = first of month, quarterly = quarter-end).
+# source_type: "publication" = an official release/report document;
+#              "official table" = the publisher's own published data table (same database the
+#              dashboard reads, so it checks the pipeline and transformations, not the publisher).
+
+accessed: 2026-11-29
+
+references:
+  # 1. Exchange rate ---------------------------------------------------------------
+  - indicator: exchange_rate
+    series: fx_buy
+    measure: level
+    date: 2026-10-30
+    value: 450.80
+    decimals: 2
+    kind: level
+    units: colones per US$
+    source_type: official table
+    url: https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/6?Cuadro=1
+    note: BCCR reference rate, buy. Also reported in press coverage of the official rate.
+    accessed: 2026-11-29
+  - indicator: exchange_rate
+    series: fx_sell
+    measure: level
+    date: 2026-10-30
+    value: 455.44
+    decimals: 2
+    kind: level
+    units: colones per US$
+    source_type: official table
+    url: https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/6?Cuadro=1
+    note: BCCR reference rate, sell.
+    accessed: 2026-11-29
+  - indicator: exchange_rate
+    series: itcer
+    measure: level
+    date: 2022-01-01
+    value: 95.7
+    decimals: 1
+    kind: level
+    units: index, Jan 1997 = 100
+    source_type: publication
+    url: https://gee.bccr.fi.cr/indicadoreseconomicos/Documentos/Informe%20Mensual/2024/IMCE_agosto_2024.pdf
+    note: BCCR Informe Mensual de Coyuntura Económica, August 2024, ITCER table (Ene 2022 = 95.7).
+    accessed: 2026-11-29
+
+  # 2. Inflation -------------------------------------------------------------------
+  - indicator: inflation
+    series: cpi_cr
+    measure: yoy
+    date: 2026-09-01
+    value: 0.34
+    kind: rate
+    units: "%"
+    source_type: publication
+    url: https://admin.inec.cr/sites/default/files/2026-10/coEconomIPC092026-01.pdf
+    note: INEC, Índice de Precios al Consumidor, September 2026 release (7 Oct 2026), variación interanual.
+    accessed: 2026-11-29
+  - indicator: inflation
+    series: cpi_cr
+    measure: yoy
+    date: 2026-08-01
+    value: -0.17
+    kind: rate
+    units: "%"
+    source_type: publication
+    url: https://admin.inec.cr/sites/default/files/2026-10/coEconomIPC092026-01.pdf
+    note: Same release, Cuadro 3 (agosto 2026, variación interanual).
+    accessed: 2026-11-29
+  - indicator: inflation
+    series: cpi_cr
+    measure: yoy
+    date: 2025-10-01
+    value: -0.38
+    kind: rate
+    units: "%"
+    source_type: publication
+    url: https://admin.inec.cr/sites/default/files/2026-10/coEconomIPC092026-01.pdf
+    note: Same release, Cuadro 3 (octubre 2025, variación interanual).
+    accessed: 2026-11-29
+
+  # 3. Policy rate -----------------------------------------------------------------
+  - indicator: policy_rate
+    series: tpm
+    measure: level
+    date: 2026-11-29
+    value: 2.75
+    decimals: 2
+    kind: level
+    units: "% per year"
+    source_type: publication
+    url: https://www.bccr.fi.cr/cr/es/noticias/comunicados-de-prensa/por-unanimidad-la-junta-directiva-del-bccr-acordo-reducir-la-tasa-de-politica-monetaria-en-25-puntos-base-para-ubicarla-en-2,75-porciento-anual.html
+    note: BCCR press release 26 Nov 2026 - TPM cut to 2.75% "a partir del 27 de noviembre".
+    accessed: 2026-11-29
+  - indicator: policy_rate
+    series: tpm
+    measure: level
+    date: 2026-09-24
+    value: 3.00
+    decimals: 2
+    kind: level
+    units: "% per year"
+    source_type: publication
+    url: https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2026/junta-directiva-del-bccr-acordo-mantener-la-tasa-de-politica-monetaria-en-3,00-por-ciento-anual-24-09-2026.html
+    note: BCCR release 24 Sep 2026 - TPM maintained at 3.00% (set by the 23 Jul 2026 cut).
+    accessed: 2026-11-29
+  - indicator: policy_rate
+    series: tpm
+    measure: level
+    date: 2026-01-22
+    value: 3.25
+    decimals: 2
+    kind: level
+    units: "% per year"
+    source_type: publication
+    url: https://www.bccr.fi.cr/cr/es/noticias/comunicados-de-prensa/comunicado-politica-monetaria-01-2026.html
+    note: BCCR release 22 Jan 2026 - TPM maintained at 3.25%. (The brief's "April 2026 cut to 3.25%" did not occur.)
+    accessed: 2026-11-29
+
+  # 4. Economic activity (IMAE trend-cycle) -----------------------------------------
+  - indicator: activity
+    series: imae_total
+    measure: yoy
+    date: 2026-09-01
+    value: 2.4
+    kind: rate
+    units: "%"
+    source_type: publication
+    url: https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2026/comentario-sobre-la-economia-nacional-n-6-2026.html
+    note: BCCR news item of 11 Nov 2026 shown on this page - "La producción nacional creció 2,4 % ... en setiembre del 2026 ... serie tendencia ciclo del IMAE".
+    accessed: 2026-11-29
+  - indicator: activity
+    series: imae_rd
+    measure: yoy
+    date: 2026-09-01
+    value: 3.3
+    kind: rate
+    units: "%"
+    source_type: publication
+    url: https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2026/comentario-sobre-la-economia-nacional-n-6-2026.html
+    note: Same item - "el régimen definitivo creció 3,3 %".
+    accessed: 2026-11-29
+  - indicator: activity
+    series: imae_rd
+    measure: yoy
+    date: 2026-03-01
+    value: 3.8
+    kind: rate
+    units: "%"
+    source_type: publication
+    url: https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2026/indice-mensual-de-actividad-economica-para-marzo-del-2026.html
+    note: BCCR IMAE release for March 2026 - régimen definitivo 3.8%.
+    accessed: 2026-11-29
+  - indicator: activity
+    series: imae_total
+    measure: yoy
+    date: 2026-03-01
+    value: 4.6
+    kind: rate
+    vintage: true
+    units: "%"
+    source_type: publication
+    url: https://www.bccr.fi.cr/cr/es/noticias/listado-de-noticias/2026/indice-mensual-de-actividad-economica-para-marzo-del-2026.html
+    note: First release for March 2026 (trend-cycle 4.6%). Trend-cycle values are revised with each release; the current vintage reads about 4.0%.
+    accessed: 2026-11-29
+
+  # 5. Tourist arrivals (ICT) ------------------------------------------------------
+  - indicator: arrivals
+    series: arrivals_total
+    measure: sum
+    start: 2025-01-01
+    end: 2025-12-01
+    value: 2943991
+    decimals: 0
+    kind: level
+    units: persons
+    source_type: publication
+    url: https://www.ict.go.cr/es/documentos-institucionales/estadísticas/informes-estadísticos/anuarios/2005-2015/3297-anuario-de-turismo-2025.html
+    note: ICT Anuario de Turismo 2025, Cuadro 6 (total 2025); also ICT workbook "Series sitio web ICT 2025".
+    accessed: 2026-11-29
+  - indicator: arrivals
+    series: arrivals_total
+    measure: level
+    date: 2026-10-01
+    value: 144010
+    decimals: 0
+    kind: level
+    units: persons
+    source_type: publication
+    url: https://www.ict.go.cr/en/documents/estadísticas/informes-estadísticos/recientes/2893-2025.html
+    note: ICT Llegadas internacionales 2026 monthly report, Cuadro 1 (octubre).
+    accessed: 2026-11-29
+  - indicator: arrivals
+    series: arrivals_total
+    measure: sum
+    start: 2026-01-01
+    end: 2026-10-01
+    value: 2454330
+    decimals: 0
+    kind: level
+    units: persons
+    source_type: publication
+    url: https://www.ict.go.cr/en/documents/estadísticas/informes-estadísticos/recientes/2893-2025.html
+    note: Same report, Cuadro 1 (Ene-Oct 2026).
+    accessed: 2026-11-29
+  - indicator: arrivals
+    series: arrivals_us
+    measure: sum
+    start: 2025-01-01
+    end: 2025-12-01
+    value: 1627807
+    decimals: 0
+    kind: level
+    units: persons
+    source_type: publication
+    url: https://www.ict.go.cr/es/documentos-institucionales/estadísticas/informes-estadísticos/recientes/3276-2025-12-llegadas-internacionales.html
+    note: ICT December 2025 report, Cuadro 1, Estados Unidos total 2025.
+    accessed: 2026-11-29
+
+  # 6. Travel receipts (balance of payments) ---------------------------------------
+  - indicator: travel
+    series: travel_credits
+    measure: sum
+    start: 2025-03-31
+    end: 2025-12-31
+    value: 5571
+    decimals: 0
+    kind: level
+    units: US$ millions
+    source_type: official table
+    url: https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/768?Cuadro=342
+    note: BCCR quarterly balance of payments (BPM6), services exports, Viajes, sum of 2025 quarters; matches the US$5,571 million in press reports of the official figures.
+    accessed: 2026-11-29
+  - indicator: travel
+    series: travel_credits
+    measure: level
+    date: 2026-06-30
+    value: 1321.7
+    decimals: 1
+    kind: level
+    units: US$ millions
+    source_type: official table
+    url: https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/768?Cuadro=342
+    note: Same table, Q2 2026 (preliminary).
+    accessed: 2026-11-29
+
+  # 7. Lodging (IMAE accommodation & food services) --------------------------------
+  - indicator: lodging
+    series: lodging
+    measure: yoy
+    date: 2026-09-01
+    value: 2.57
+    kind: rate
+    units: "%"
+    source_type: official table
+    url: https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1591?Cuadro=947
+    note: BCCR IMAE by industry, trend-cycle, published variación interanual for "Activ alojamiento y serv de comida (I)" (code 95311).
+    accessed: 2026-11-29
+  - indicator: lodging
+    series: lodging
+    measure: yoy
+    date: 2026-03-01
+    value: 5.31
+    kind: rate
+    units: "%"
+    source_type: official table
+    url: https://sdd.bccr.fi.cr/es/IndicadoresEconomicos/Inicio/Contenedor/1591?Cuadro=947
+    note: Same table, March 2026.
+    accessed: 2026-11-29
+
+  # 8. Political stability (WGI) ---------------------------------------------------
+  - indicator: stability
+    series: wgi_pv_cri
+    measure: level
+    date: 2025-12-31
+    value: 87.04
+    decimals: 2
+    kind: level
+    units: score 0-100
+    source_type: official table
+    url: https://api.worldbank.org/v2/country/CRI/indicator/GOV_WGI_PV.SC?format=json&date=2025
+    note: World Bank WGI, Political Stability and Absence of Violence/Terrorism, score, Costa Rica 2025.
+    accessed: 2026-11-29
+  - indicator: stability
+    series: wgi_pv_pan
+    measure: level
+    date: 2025-12-31
+    value: 69.87
+    decimals: 2
+    kind: level
+    units: score 0-100
+    source_type: official table
+    url: https://api.worldbank.org/v2/country/PAN/indicator/GOV_WGI_PV.SC?format=json&date=2025
+    note: Panama 2025.
+    accessed: 2026-11-29
+  - indicator: stability
+    series: wgi_pv_mex
+    measure: level
+    date: 2025-12-31
+    value: 54.95
+    decimals: 2
+    kind: level
+    units: score 0-100
+    source_type: official table
+    url: https://api.worldbank.org/v2/country/MEX/indicator/GOV_WGI_PV.SC?format=json&date=2025
+    note: Mexico 2025.
+    accessed: 2026-11-29

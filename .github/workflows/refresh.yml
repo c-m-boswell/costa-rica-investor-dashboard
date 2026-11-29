@@ -1,0 +1,68 @@
+name: Refresh and verify data
+
+on:
+  schedule:
+    - cron: "17 12 * * 1"   # every Monday, 12:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch every series
+        env:
+          BCCR_TOKEN: ${{ secrets.BCCR_TOKEN }}
+          BCCR_EMAIL: ${{ secrets.BCCR_EMAIL }}
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+        run: python scripts/refresh_data.py
+
+      - name: Verify data
+        id: verify
+        continue-on-error: true   # commit the data and the report even if a check fails; fail the job at the end
+        run: python scripts/verify_data.py
+
+      - name: Run tests
+        run: python -m pytest
+
+      - name: Upload verification report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-report
+          path: verification/
+
+      - name: Commit updated data and verification report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data verification
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Data refresh $(date -u +%Y-%m-%d) (run ${{ github.run_id }})"
+            git push
+          fi
+
+      - name: Fail if verification failed
+        if: steps.verify.outcome == 'failure'
+        run: |
+          echo "::error::verify_data.py reported failures - see verification/report.md"
+          exit 1
