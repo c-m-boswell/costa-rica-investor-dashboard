@@ -7,7 +7,7 @@
   "code": "GOV_WGI_PV.SC",
   "units": "score, 0-100",
   "frequency": "annual",
-  "fetched_at": "2026-11-29T20:29:00+00:00",
+  "fetched_at": "2026-11-29T20:30:25+00:00",
   "first_obs": "2013-12-31",
   "last_obs": "2025-12-31",
   "row_count": 13,

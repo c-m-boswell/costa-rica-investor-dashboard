@@ -3,97 +3,97 @@ fx_sell,format,PASS,5081 rows; dates/values parse; unique; sorted; daily convent
 fx_sell,coverage,PASS,"first 2013-01-01, last 2026-11-29"
 fx_sell,range,PASS,"min 445.2, max 698.4; allowed [400, 750]"
 fx_sell,freshness,PASS,latest 2026-11-29; within publication lag until 2026-12-06
-fx_sell,metadata,PASS,fetched_at 2026-11-29T20:28:42+00:00; source BCCR
+fx_sell,metadata,PASS,fetched_at 2026-11-29T20:30:10+00:00; source BCCR
 fx_buy,format,PASS,5081 rows; dates/values parse; unique; sorted; daily convention
 fx_buy,coverage,PASS,"first 2013-01-01, last 2026-11-29"
 fx_buy,range,PASS,"min 440.2, max 691.8; allowed [400, 750]"
 fx_buy,freshness,PASS,latest 2026-11-29; within publication lag until 2026-12-06
-fx_buy,metadata,PASS,fetched_at 2026-11-29T20:28:43+00:00; source BCCR
+fx_buy,metadata,PASS,fetched_at 2026-11-29T20:30:11+00:00; source BCCR
 itcer,format,PASS,165 rows; dates/values parse; unique; sorted; monthly convention
 itcer,coverage,PASS,"first 2013-01-01, last 2026-09-01"
 itcer,range,PASS,"min 72.98, max 98.64; allowed [50, 150]"
 itcer,freshness,PASS,latest 2026-09-01; within publication lag until 2027-01-08
-itcer,metadata,PASS,fetched_at 2026-11-29T20:28:44+00:00; source BCCR
+itcer,metadata,PASS,fetched_at 2026-11-29T20:30:11+00:00; source BCCR
 cpi_cr,format,PASS,166 rows; dates/values parse; unique; sorted; monthly convention
 cpi_cr,coverage,PASS,"first 2013-01-01, last 2026-10-01"
 cpi_cr,range,PASS,"min 79.5, max 103.6; allowed [60, 120]"
 cpi_cr,freshness,PASS,latest 2026-10-01; within publication lag until 2027-02-08
-cpi_cr,metadata,PASS,fetched_at 2026-11-29T20:28:44+00:00; source INEC (via BCCR)
+cpi_cr,metadata,PASS,fetched_at 2026-11-29T20:30:12+00:00; source INEC (via BCCR)
 cpi_cr_yoy_official,format,PASS,166 rows; dates/values parse; unique; sorted; monthly convention
 cpi_cr_yoy_official,coverage,PASS,"first 2013-01-01, last 2026-10-01"
 cpi_cr_yoy_official,range,PASS,"min -3.278, max 12.13; allowed [-5, 15]"
 cpi_cr_yoy_official,freshness,PASS,latest 2026-10-01; within publication lag until 2027-02-08
-cpi_cr_yoy_official,metadata,PASS,fetched_at 2026-11-29T20:28:45+00:00; source INEC (via BCCR)
+cpi_cr_yoy_official,metadata,PASS,fetched_at 2026-11-29T20:30:12+00:00; source INEC (via BCCR)
 tpm,format,PASS,5081 rows; dates/values parse; unique; sorted; daily convention
 tpm,coverage,PASS,"first 2013-01-01, last 2026-11-29"
 tpm,range,PASS,"min 0.75, max 9; allowed [0, 15]"
 tpm,freshness,PASS,latest 2026-11-29; within publication lag until 2026-12-06
-tpm,metadata,PASS,fetched_at 2026-11-29T20:28:46+00:00; source BCCR
+tpm,metadata,PASS,fetched_at 2026-11-29T20:30:13+00:00; source BCCR
 imae_total,format,PASS,165 rows; dates/values parse; unique; sorted; monthly convention
 imae_total,coverage,PASS,"first 2013-01-01, last 2026-09-01"
 imae_total,range,PASS,"min 74.96, max 119.5; allowed [50, 200]"
 imae_total,freshness,PASS,latest 2026-09-01; within publication lag until 2027-01-08
-imae_total,metadata,PASS,fetched_at 2026-11-29T20:28:46+00:00; source BCCR
+imae_total,metadata,PASS,fetched_at 2026-11-29T20:30:13+00:00; source BCCR
 imae_total_yoy_official,format,PASS,165 rows; dates/values parse; unique; sorted; monthly convention
 imae_total_yoy_official,coverage,PASS,"first 2013-01-01, last 2026-09-01"
 imae_total_yoy_official,range,PASS,"min -5.49, max 9.931; allowed [-25, 25]"
 imae_total_yoy_official,freshness,PASS,latest 2026-09-01; within publication lag until 2027-01-08
-imae_total_yoy_official,metadata,PASS,fetched_at 2026-11-29T20:28:47+00:00; source BCCR
+imae_total_yoy_official,metadata,PASS,fetched_at 2026-11-29T20:30:14+00:00; source BCCR
 imae_rd,format,PASS,165 rows; dates/values parse; unique; sorted; monthly convention
 imae_rd,coverage,PASS,"first 2013-01-01, last 2026-09-01"
 imae_rd,range,PASS,"min 81.71, max 114.5; allowed [50, 200]"
 imae_rd,freshness,PASS,latest 2026-09-01; within publication lag until 2027-01-08
-imae_rd,metadata,PASS,fetched_at 2026-11-29T20:28:47+00:00; source BCCR
+imae_rd,metadata,PASS,fetched_at 2026-11-29T20:30:14+00:00; source BCCR
 imae_rd_yoy_official,format,PASS,165 rows; dates/values parse; unique; sorted; monthly convention
 imae_rd_yoy_official,coverage,PASS,"first 2013-01-01, last 2026-09-01"
 imae_rd_yoy_official,range,PASS,"min -10.07, max 11.44; allowed [-25, 25]"
 imae_rd_yoy_official,freshness,PASS,latest 2026-09-01; within publication lag until 2027-01-08
-imae_rd_yoy_official,metadata,PASS,fetched_at 2026-11-29T20:28:48+00:00; source BCCR
+imae_rd_yoy_official,metadata,PASS,fetched_at 2026-11-29T20:30:15+00:00; source BCCR
 travel_credits,format,PASS,54 rows; dates/values parse; unique; sorted; quarterly convention
 travel_credits,coverage,PASS,"first 2013-03-31, last 2026-06-30"
 travel_credits,range,PASS,"min 5.494, max 2,034; allowed [0, 3,000]"
 travel_credits,freshness,PASS,latest 2026-06-30; within publication lag until 2027-01-16
-travel_credits,metadata,PASS,fetched_at 2026-11-29T20:28:48+00:00; source BCCR
+travel_credits,metadata,PASS,fetched_at 2026-11-29T20:30:16+00:00; source BCCR
 lodging,format,PASS,165 rows; dates/values parse; unique; sorted; monthly convention
 lodging,coverage,PASS,"first 2013-01-01, last 2026-09-01"
 lodging,range,PASS,"min 46.2, max 132.1; allowed [20, 200]"
 lodging,freshness,PASS,latest 2026-09-01; within publication lag until 2027-01-08
-lodging,metadata,PASS,fetched_at 2026-11-29T20:28:49+00:00; source BCCR
+lodging,metadata,PASS,fetched_at 2026-11-29T20:30:16+00:00; source BCCR
 lodging_yoy_official,format,PASS,165 rows; dates/values parse; unique; sorted; monthly convention
 lodging_yoy_official,coverage,PASS,"first 2013-01-01, last 2026-09-01"
 lodging_yoy_official,range,PASS,"min -64.23, max 100.9; allowed [-100, 400]"
 lodging_yoy_official,freshness,PASS,latest 2026-09-01; within publication lag until 2027-01-08
-lodging_yoy_official,metadata,PASS,fetched_at 2026-11-29T20:28:49+00:00; source BCCR
+lodging_yoy_official,metadata,PASS,fetched_at 2026-11-29T20:30:17+00:00; source BCCR
 arrivals_total,format,PASS,166 rows; dates/values parse; unique; sorted; monthly convention
 arrivals_total,coverage,PASS,"first 2013-01-01, last 2026-10-01"
 arrivals_total,range,PASS,"min 1,022, max 3.798e+05; allowed [0, 600,000]"
 arrivals_total,freshness,PASS,latest 2026-10-01; within publication lag until 2027-02-08
-arrivals_total,metadata,PASS,fetched_at 2026-11-29T20:28:57+00:00; source ICT
+arrivals_total,metadata,PASS,fetched_at 2026-11-29T20:30:24+00:00; source ICT
 arrivals_us,format,PASS,166 rows; dates/values parse; unique; sorted; monthly convention
 arrivals_us,coverage,PASS,"first 2013-01-01, last 2026-10-01"
 arrivals_us,range,PASS,"min 200, max 2.196e+05; allowed [0, 300,000]"
 arrivals_us,freshness,PASS,latest 2026-10-01; within publication lag until 2027-02-08
-arrivals_us,metadata,PASS,fetched_at 2026-11-29T20:28:57+00:00; source ICT
+arrivals_us,metadata,PASS,fetched_at 2026-11-29T20:30:24+00:00; source ICT
 cpi_us,format,PASS,165 rows; dates/values parse; unique; sorted; monthly convention
 cpi_us,coverage,PASS,"first 2013-01-01, last 2026-10-01; documented gaps: 2025-10-01 (Data unavailable due to the 2025 lapse in appropriations)"
 cpi_us,range,PASS,"min 230.3, max 337.5; allowed [200, 450]"
 cpi_us,freshness,PASS,latest 2026-10-01; within publication lag until 2027-02-08
-cpi_us,metadata,PASS,fetched_at 2026-11-29T20:28:59+00:00; source BLS
+cpi_us,metadata,PASS,fetched_at 2026-11-29T20:30:25+00:00; source BLS
 wgi_pv_cri,format,PASS,13 rows; dates/values parse; unique; sorted; annual convention
 wgi_pv_cri,coverage,PASS,"first 2013-12-31, last 2025-12-31"
 wgi_pv_cri,range,PASS,"min 76.8, max 87.74; allowed [0, 100]"
 wgi_pv_cri,freshness,PASS,latest 2025-12-31; within publication lag until 2028-06-30
-wgi_pv_cri,metadata,PASS,fetched_at 2026-11-29T20:29:00+00:00; source World Bank (WGI)
+wgi_pv_cri,metadata,PASS,fetched_at 2026-11-29T20:30:25+00:00; source World Bank (WGI)
 wgi_pv_pan,format,PASS,13 rows; dates/values parse; unique; sorted; annual convention
 wgi_pv_pan,coverage,PASS,"first 2013-12-31, last 2025-12-31"
 wgi_pv_pan,range,PASS,"min 64.12, max 74.23; allowed [0, 100]"
 wgi_pv_pan,freshness,PASS,latest 2025-12-31; within publication lag until 2028-06-30
-wgi_pv_pan,metadata,PASS,fetched_at 2026-11-29T20:29:00+00:00; source World Bank (WGI)
+wgi_pv_pan,metadata,PASS,fetched_at 2026-11-29T20:30:25+00:00; source World Bank (WGI)
 wgi_pv_mex,format,PASS,13 rows; dates/values parse; unique; sorted; annual convention
 wgi_pv_mex,coverage,PASS,"first 2013-12-31, last 2025-12-31"
 wgi_pv_mex,range,PASS,"min 47.43, max 55.44; allowed [0, 100]"
 wgi_pv_mex,freshness,PASS,latest 2025-12-31; within publication lag until 2028-06-30
-wgi_pv_mex,metadata,PASS,fetched_at 2026-11-29T20:29:00+00:00; source World Bank (WGI)
+wgi_pv_mex,metadata,PASS,fetched_at 2026-11-29T20:30:25+00:00; source World Bank (WGI)
 transform,cards computable,PASS,all 8 cards compute from the snapshots
 transform,inflation yoy,PASS,154 values; max |difference| vs app = 0.00e+00
 transform,inflation yoy range,PASS,"min -3.28, max 12.13; allowed [-5, 15]"
