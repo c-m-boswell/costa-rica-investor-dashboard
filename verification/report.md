@@ -1,21 +1,21 @@
 # Verification report
 
-Generated 2026-11-29T20:30:26+00:00 by `scripts/verify_data.py` from the snapshots in `data/`.
+Generated 2026-12-01T02:01:30+00:00 by `scripts/verify_data.py` from the snapshots in `data/`.
 
 **Overall: PASS** - 142 passed, 0 failed, 0 stale, 1 revised (first-release values later revised by the publisher).
 
-Last data refresh (`data/refresh_log.json`): started 2026-11-29T20:30:09+00:00, 19 series fetched live, 0 kept their previous snapshot, 0 failed.
+Last data refresh (`data/refresh_log.json`): started 2026-12-01T02:01:12+00:00, 19 series fetched live, 0 kept their previous snapshot, 0 failed.
 
 ## Series checks
 
 | Series | Code | Freq. | First | Last | Rows | Format | Coverage | Range | Freshness | Metadata |
 |---|---|---|---|---|---|---|---|---|---|---|
-| `fx_sell` | 318 | daily | 2013-01-01 | 2026-11-29 | 5081 | PASS | PASS | PASS | PASS | PASS |
-| `fx_buy` | 317 | daily | 2013-01-01 | 2026-11-29 | 5081 | PASS | PASS | PASS | PASS | PASS |
+| `fx_sell` | 318 | daily | 2013-01-01 | 2026-12-01 | 5083 | PASS | PASS | PASS | PASS | PASS |
+| `fx_buy` | 317 | daily | 2013-01-01 | 2026-12-01 | 5083 | PASS | PASS | PASS | PASS | PASS |
 | `itcer` | 24329 | monthly | 2013-01-01 | 2026-09-01 | 165 | PASS | PASS | PASS | PASS | PASS |
 | `cpi_cr` | 98404 | monthly | 2013-01-01 | 2026-10-01 | 166 | PASS | PASS | PASS | PASS | PASS |
 | `cpi_cr_yoy_official` | 98407 | monthly | 2013-01-01 | 2026-10-01 | 166 | PASS | PASS | PASS | PASS | PASS |
-| `tpm` | 3541 | daily | 2013-01-01 | 2026-11-29 | 5081 | PASS | PASS | PASS | PASS | PASS |
+| `tpm` | 3541 | daily | 2013-01-01 | 2026-11-30 | 5082 | PASS | PASS | PASS | PASS | PASS |
 | `imae_total` | 94995 | monthly | 2013-01-01 | 2026-09-01 | 165 | PASS | PASS | PASS | PASS | PASS |
 | `imae_total_yoy_official` | 95262 | monthly | 2013-01-01 | 2026-09-01 | 165 | PASS | PASS | PASS | PASS | PASS |
 | `imae_rd` | 95058 | monthly | 2013-01-01 | 2026-09-01 | 165 | PASS | PASS | PASS | PASS | PASS |

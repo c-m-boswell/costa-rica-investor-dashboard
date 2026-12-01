@@ -7,9 +7,9 @@
   "code": "318",
   "units": "colones per US$",
   "frequency": "daily",
-  "fetched_at": "2026-11-29T20:30:10+00:00",
+  "fetched_at": "2026-12-01T02:01:13+00:00",
   "first_obs": "2013-01-01",
-  "last_obs": "2026-11-29",
-  "row_count": 5081,
+  "last_obs": "2026-12-01",
+  "row_count": 5083,
   "notes": "Quotation: colones per 1 US dollar."
 }
