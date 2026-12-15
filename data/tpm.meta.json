@@ -7,9 +7,9 @@
   "code": "3541",
   "units": "% per year",
   "frequency": "daily",
-  "fetched_at": "2026-12-08T01:58:56+00:00",
+  "fetched_at": "2026-12-15T10:04:42+00:00",
   "first_obs": "2013-01-01",
-  "last_obs": "2026-12-07",
-  "row_count": 5089,
+  "last_obs": "2026-12-15",
+  "row_count": 5097,
   "notes": ""
 }

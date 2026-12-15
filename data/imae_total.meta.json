@@ -7,9 +7,9 @@
   "code": "94995",
   "units": "index, 2022 = 100",
   "frequency": "monthly",
-  "fetched_at": "2026-12-08T01:58:57+00:00",
+  "fetched_at": "2026-12-15T10:04:42+00:00",
   "first_obs": "2013-01-01",
-  "last_obs": "2026-09-01",
-  "row_count": 165,
+  "last_obs": "2026-10-01",
+  "row_count": 166,
   "notes": ""
 }
